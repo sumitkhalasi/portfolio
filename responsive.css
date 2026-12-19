@@ -1,0 +1,25 @@
+@media (max-width: 1000px) {
+  .nav-shell { gap: 13px; }.nav-menu { gap: 12px; }.nav-menu a { font-size: 10px; }.nav-actions .button { display: none; }
+  .hero { min-height: 610px; }.hero-art { min-height: 370px; }.interest-grid { grid-template-columns: repeat(2, 1fr); }.interest-card { min-height: 225px; }
+  .about-preview, .roadmap-band { gap: 55px; }.about-story { gap: 55px; }.contact-layout { gap: 50px; }
+}
+@media (max-width: 760px) {
+  html { scroll-padding-top: 78px; }.section-wrap { width: min(100% - 40px, var(--content)); }.section { padding-block: 78px; }
+  .nav-shell { width: calc(100% - 36px); min-height: 68px; }.menu-toggle { display: flex; flex-direction: column; justify-content: center; gap: 5px; padding: 0 10px; border-radius: 9px; }.menu-toggle span { display: block; width: 16px; height: 1px; background: var(--text); transition: transform .2s; }.menu-toggle[aria-expanded="true"] span:first-child { transform: translateY(3px) rotate(45deg); }.menu-toggle[aria-expanded="true"] span:last-child { transform: translateY(-3px) rotate(-45deg); }
+  .nav-actions { margin-left: auto; }.nav-menu { position: absolute; top: 67px; right: 0; left: 0; display: none; align-items: stretch; gap: 0; padding: 8px 20px 17px; border-bottom: 1px solid var(--line); background: var(--bg); }.nav-menu.open { display: flex; flex-direction: column; }.nav-menu a { padding: 12px 4px; border-bottom: 1px solid var(--line); font-size: 13px; }.nav-menu a::after { display: none; }
+  .hero { min-height: auto; grid-template-columns: 1fr; gap: 10px; padding-block: 75px 100px; }.hero-copy { position: relative; z-index: 2; }.hero h1 { font-size: clamp(50px, 11vw, 74px); }.hero-art { grid-row: 1; min-height: 310px; max-width: 480px; width: 100%; margin: -5px auto 10px; }.profile-frame { width: 230px; }.orbit-one { width: 78%; }.orbit-two { width: 88%; }.floating-chip { font-size: 8px; }.chip-top { top: 10%; right: 3%; }.chip-bottom { bottom: 9%; left: 1%; }.hero-grid-pattern { top: 3%; width: 100%; height: 53%; }.scroll-cue { bottom: 28px; }
+  .about-preview { grid-template-columns: 1fr; gap: 10px; }.about-preview-copy { max-width: 620px; }.section-heading h2, .roadmap-copy h2 { font-size: 44px; }
+  .project-grid { grid-template-columns: 1fr 1fr; }.project-card:last-child:nth-child(odd) { grid-column: span 2; }
+  .roadmap-band { grid-template-columns: 1fr; gap: 28px; padding-block: 70px; }.credentials-grid { grid-template-columns: 1fr; gap: 50px; }.credential-block .section-lead { min-height: 0; }
+  .activity-grid { grid-template-columns: 1fr; }
+  .contact-banner { align-items: flex-start; flex-direction: column; margin-bottom: 65px; padding: 30px 25px; }.site-footer { flex-wrap: wrap; justify-content: flex-start; padding-inline: 20px; }.site-footer p { order: 3; width: 100%; }
+  .page-hero { padding-block: 75px 45px; }.page-intro { font-size: 15px; }.about-story { grid-template-columns: 1fr; gap: 45px; }.story-visual { width: min(100%, 400px); margin-inline: auto; }.story-copy h2 { font-size: 38px; }
+  .project-detail { grid-template-columns: 1fr; gap: 19px; }.project-detail .project-art { min-height: 200px; }.contact-layout { grid-template-columns: 1fr; gap: 34px; }.contact-form { padding: 21px; }
+}
+@media (max-width: 480px) {
+  .section-wrap { width: calc(100% - 32px); }.brand { gap: 7px; font-size: 9px; }.brand-mark { width: 31px; height: 31px; }.theme-toggle { width: 35px; height: 35px; }
+  .hero h1 { font-size: 48px; }.hero-intro { font-size: 13px; }.hero-actions .button { min-height: 44px; padding-inline: 13px; font-size: 11px; }.hero-art { min-height: 275px; }.profile-frame { width: 205px; }.floating-chip { padding: 8px 10px; }.chip-top { right: 0; }.chip-bottom { left: 0; }
+  .section-heading h2, .roadmap-copy h2 { font-size: 38px; }.large-copy { font-size: 17px; }.interest-grid { grid-template-columns: 1fr; }.interest-card { min-height: 0; }.project-grid { grid-template-columns: 1fr; }.project-card:last-child:nth-child(odd) { grid-column: auto; }.project-art { min-height: 175px; }.section-topline { align-items: flex-start; flex-direction: column; }.section-topline .text-link { margin: 0; }
+  .credentials-grid { gap: 40px; }.credential-block h2 { font-size: 37px; }.contact-banner { width: calc(100% - 32px); }.site-footer { gap: 10px; }.site-footer > span { margin-left: auto; font-size: 9px; }
+  .page-hero h1 { font-size: 45px; }.story-copy h2 { font-size: 34px; }.timeline { margin-left: 8px; padding-left: 34px; }.timeline-number { left: -34px; }.timeline h3 { font-size: 15px; }.form-row { grid-template-columns: 1fr; gap: 0; }
+}
